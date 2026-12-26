@@ -1,4 +1,7 @@
 
+# Archived: Please use https://github.com/iFloneUEFN/UEFN-MacPatcher instead
+
+
 # Verse for macOS
 
 
